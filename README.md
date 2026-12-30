@@ -26,7 +26,7 @@ This is a fork of [OpenSky by CosmoJM](https://github.com/CosmoJM/OpenSky), a fa
 ## Install
 On a Raspberry Pi 4/5 with Raspberry Pi OS (64-bit, desktop) and a touchscreen:
 ```bash
-git clone https://github.com/jbshep1998/opensky.git ~/OpenSky && cd ~/OpenSky && ./install.sh
+git clone https://github.com/jbshep1998/OpenSky_JBS.git ~/OpenSky && cd ~/OpenSky && ./install.sh
 ```
 Step by step: [Install](docs/install.md) · settings: [Settings](docs/configure.md) ·
 Google Calendar with editing: [Google Calendar](docs/google-calendar.md) ·
